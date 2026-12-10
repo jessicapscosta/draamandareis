@@ -1,9 +1,5 @@
 [
   {
-    "categoria": "Trabalhista",
-    "titulo": "Adicional de insalubridade e periculosidade: quem tem direito e como calcular"
-  },
-  {
     "categoria": "Familia",
     "titulo": "Multiparentalidade: quando a lei reconhece mais de dois pais ou maes"
   },
@@ -14,5 +10,53 @@
   {
     "categoria": "Previdenciario",
     "titulo": "Auxilio-acidente: em que casos e devido e como difere do auxilio-doenca"
+  },
+  {
+    "categoria": "Previdenciario",
+    "titulo": "Auxílio-reclusão: quem tem direito e como solicitar o benefício"
+  },
+  {
+    "categoria": "Previdenciario",
+    "titulo": "Revisão de salário‑de‑benefício após aumento do salário mínimo: requisitos e procedimento"
+  },
+  {
+    "categoria": "Previdenciario",
+    "titulo": "Aposentadoria por idade para professores: regras específicas e cálculo do benefício"
+  },
+  {
+    "categoria": "Trabalhista",
+    "titulo": "Teletrabalho e ergonomia: obrigações do empregador na prevenção de lesões"
+  },
+  {
+    "categoria": "Trabalhista",
+    "titulo": "Estabilidade da gestante em caso de acidente de trabalho: garantias e prazos"
+  },
+  {
+    "categoria": "Trabalhista",
+    "titulo": "Direitos dos trabalhadores autônomos diante da reforma trabalhista de 2023"
+  },
+  {
+    "categoria": "Familia",
+    "titulo": "Adoção internacional: etapas, documentos e desafios para brasileiros"
+  },
+  {
+    "categoria": "Familia",
+    "titulo": "Violência doméstica e medidas protetivas: como o direito de família assegura a proteção da vítima"
+  },
+  {
+    "categoria": "Familia",
+    "titulo": "Paternidade socioafetiva: reconhecimento e efeitos patrimoniais"
+  },
+  {
+    "categoria": "Eleitoral",
+    "titulo": "Financiamento de campanha nas eleições municipais: limites, doações e prestação de contas"
+  },
+  {
+    "categoria": "Eleitoral",
+    "titulo": "Uso de inteligência artificial nas campanhas eleitorais: limites legais e riscos de desinformação"
+  },
+  {
+    "categoria": "Eleitoral",
+    "titulo": "Voto de brasileiros no exterior: como se registrar e exercer o direito nas eleições gerais"
   }
 ]
