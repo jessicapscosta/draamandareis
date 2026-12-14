@@ -136,6 +136,8 @@
       nav { padding: .9rem 5%; } .nav-links { display: none; }
     }
   </style>
+<link rel="stylesheet" href="../editorial.css"/>
+<script src="../editorial.js" defer></script>
 </head>
 <body>
 
@@ -146,7 +148,8 @@
   <div class="nav-logo">
     <img src="../images/logo.png" alt="Amanda Reis Advocacia"/>
   </div>
-  <ul class="nav-links">
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-navigation" aria-label="Abrir menu"><span>Menu</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+<ul class="nav-links" id="main-navigation">
     <li><a href="../index.html#sobre">Sobre</a></li>
     <li><a href="../index.html#atuacao">Atuação</a></li>
     <li><a href="../index.html#diferenciais">Diferenciais</a></li>

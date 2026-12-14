@@ -634,6 +634,8 @@
       .hstat { flex: 1 1 100%; text-align: center; }
     }
   </style>
+<link rel="stylesheet" href="editorial.css"/>
+<script src="editorial.js" defer></script>
 </head>
 <body>
 
@@ -645,7 +647,8 @@
   <div class="nav-logo">
     <img src="images/logo.png" alt="Amanda Reis Advocacia"/>
   </div>
-  <ul class="nav-links">
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-navigation" aria-label="Abrir menu"><span>Menu</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+<ul class="nav-links" id="main-navigation">
     <li><a href="#sobre">Sobre</a></li>
     <li><a href="#atuacao">Atuação</a></li>
     <li><a href="#diferenciais">Diferenciais</a></li>
@@ -657,10 +660,11 @@
 <section class="hero" id="home">
   <div class="hero-bg"></div>
 
+  <div class="hero-mobile-stage">
   <div class="hero-left">
     <div class="hero-badge"><div class="dot"></div> Advocacia &amp; Consultoria Jurídica</div>
     <h1 class="hero-title">
-      Dra. Amanda<br>
+      Dra. Amanda <br>
       <em class="name-line">Reis</em>
     </h1>
     <p class="hero-oab">OAB/DF · Advogada Previdencialista, Trabalhista e Civilista</p>
@@ -676,10 +680,11 @@
 
   <div class="hero-center">
     <div class="hero-photo">
-      <img src="images/foto_hero.png" alt="Dra. Amanda Reis"/>
+      <img src="images/foto_hero.png" alt="Dra. Amanda Reis" fetchpriority="high" decoding="async"/>
     </div>
   </div>
 
+  </div>
   <div class="hero-right">
     <p class="hero-areas-title">Áreas de Atuação</p>
     <ul class="hero-area-list">
